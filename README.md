@@ -1,145 +1,102 @@
-::: {align="center"}
-```{=html}
-<!-- Replace the banner URL with your own image if desired. -->
-```
-`<img src="https://capsule-render.vercel.app/api?type=rect&color=0:111827,100:1f2937&height=160&section=header&text=VividVortexes&fontSize=42&fontColor=E5E7EB&fontAlignY=48&desc=Cybersecurity%20%7C%20Artificial%20Intelligence&descAlignY=72&descSize=16" width="100%" alt="VividVortexes — Cybersecurity and AI" />`{=html}
+<div align="center">
 
-`<a href="https://github.com/VividVortexes">`{=html}
-`<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1000&color=9CA3AF&center=true&vCenter=true&width=650&lines=Exploring+the+intersection+of+security+and+AI;Building%2C+breaking%2C+learning%2C+improving;Curious+by+default.+Always+learning." alt="Animated introduction" />`{=html}
-`</a>`{=html}
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e7490&height=190&section=header&text=VividVortexes&fontSize=46&fontColor=f8fafc&fontAlignY=36&desc=Cybersecurity%20%E2%80%A2%20Artificial%20Intelligence%20%E2%80%A2%20Software&descSize=16&descAlignY=58" width="100%" alt="VividVortexes: Cybersecurity, Artificial Intelligence and Software" />
 
-```{=html}
-<p>
-```
-`<a href="https://github.com/VividVortexes">`{=html}`<img src="https://img.shields.io/badge/GitHub-VividVortexes-18181b?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" />`{=html}`</a>`{=html}
-`<img src="https://img.shields.io/badge/Focus-Cybersecurity%20%2B%20AI-374151?style=flat-square" alt="Focus: Cybersecurity and AI" />`{=html}
-`<img src="https://img.shields.io/badge/Approach-Learn%20%7C%20Build%20%7C%20Share-374151?style=flat-square" alt="Learn, build, share" />`{=html}
-```{=html}
-</p>
-```
-:::
+<a href="https://github.com/VividVortexes">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Exploring+where+security+meets+AI;Building%2C+breaking%2C+learning%2C+improving;Curious+by+default" alt="Exploring where security meets AI. Building, breaking, learning, improving." />
+</a>
 
-------------------------------------------------------------------------
+<br/>
 
-## About
+<img src="https://img.shields.io/badge/Focus-Cybersecurity%20%2B%20AI-0e7490?style=flat-square" alt="Focus: Cybersecurity and AI" />
+<img src="https://img.shields.io/badge/Approach-Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Share-334155?style=flat-square" alt="Learn, build, share" />
 
-Hi, I'm **VividVortexes** --- an enthusiastic learner exploring
-**cybersecurity, artificial intelligence, and software engineering**.
+</div>
 
-I enjoy understanding how systems work, identifying how they can fail,
-and building practical tools that make technology more useful and
-secure.
+## 👋 About me
 
--   🔐 Exploring cybersecurity concepts, defensive security, and secure
-    system design.
--   🤖 Learning how AI can support security research, automation, and
-    intelligent applications.
--   🧪 Practising through hands-on experiments, labs, and personal
-    projects.
--   🌱 Improving one project, one concept, and one commit at a time.
+I'm **VividVortexes**, a learner who likes to understand how systems work, find out how they fail, and build practical tools that make them better.
 
-> **Current mindset:** Stay curious, build responsibly, and document
-> what you learn.
+- 🔐 **Security:** defensive concepts and secure system design
+- 🤖 **AI:** agents, LLM tooling and automation
+- 🛠️ **Building:** web apps, developer tools and embedded firmware
+- 🌱 **Method:** one project, one concept, one commit at a time
 
-## Focus areas
+> Stay curious, build responsibly, and document what you learn.
 
-::: {align="center"}
-          Cybersecurity              Artificial Intelligence
-  ------------------------------ -------------------------------
-      Security fundamentals       Machine learning fundamentals
-       Linux and networking          AI-assisted automation
-   Web and application security   LLM applications and tooling
-   Defensive security practices   Practical AI experimentation
-        Secure development               Responsible AI
-:::
+## 🚀 Selected projects
 
-*These are areas of interest, not a claim of professional certification
-or expertise.*
+| Project | What it does | Built with |
+|---|---|---|
+| **CodeNIM Agent** | Browser-based agentic IDE with a ReAct loop, five tools and real-time execution logs | NVIDIA NIM APIs |
+| **EW-SMART Scanner** | Team project for Smart India Hackathon 2026: simulated adaptive spectrum scan scheduling | Reinforcement learning (DQN, PPO) |
+| **Drone Firmware** | Flight stack with attitude estimation, telemetry, blackbox logging and swarm coordination | ESP32, STM32H743, RP2040, FreeRTOS, MAVLink v2 |
+| **Gram Sahayak** | Village information portal with government scheme data and an AI chatbot | Web, AI |
 
-## Tech stack
+## 🧰 Tech stack
 
-```{=html}
-<!-- Keep only the technologies you actively use. Replace or remove icons as your stack changes. -->
-```
-::: {align="center"}
+<div align="center">
+
 **Languages**
 
-`<img src="https://skillicons.dev/icons?i=python,rust,c,cpp,js,ts&theme=dark" alt="Python, Rust, C, C++, JavaScript and TypeScript" />`{=html}
+<img src="https://skillicons.dev/icons?i=python,rust,c,cpp,js,ts&theme=dark" alt="Python, Rust, C, C++, JavaScript, TypeScript" />
 
-**Tools & platforms**
+**Web and data**
 
-`<img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,vscode&theme=dark" alt="Linux, Bash, Git, GitHub, Docker and VS Code" />`{=html}
+<img src="https://skillicons.dev/icons?i=react,nodejs,html,css,supabase&theme=dark" alt="React, Node.js, HTML, CSS, Supabase" />
 
-**Development & data**
+**Tools and platforms**
 
-`<img src="https://skillicons.dev/icons?i=react,nodejs,html,css,supabase&theme=dark" alt="React, Node.js, HTML, CSS and Supabase" />`{=html}
-:::
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,vscode&theme=dark" alt="Linux, Bash, Git, GitHub, Docker, VS Code" />
 
-## Selected projects
+</div>
 
-```{=html}
-<!-- Replace these examples with real repositories. Do not leave placeholder links in your published profile. -->
-```
-  --------------------------------------------------------------------------------------------
-  Project                 What it does            Repository
-  ----------------------- ----------------------- --------------------------------------------
-  **Project One**         A security, automation, [View
-                          or AI project. Add a    project](https://github.com/VividVortexes)
-                          concise description of  
-                          the problem it solves.  
+## 🎯 Focus areas
 
-  **Project Two**         A tool, experiment, or  [View
-                          application you are     project](https://github.com/VividVortexes)
-                          actively developing.    
+| Cybersecurity | Artificial Intelligence |
+|---|---|
+| Security fundamentals | Machine learning fundamentals |
+| Linux and networking | AI-assisted automation |
+| Web and application security | LLM applications and tooling |
+| Defensive security practices | Practical experimentation |
+| Secure development | Responsible AI |
 
-  **Project Three**       A useful learning       [View
-                          project with a clear    project](https://github.com/VividVortexes)
-                          outcome and documented  
-                          setup.                  
-  --------------------------------------------------------------------------------------------
+<sub>These are areas of interest and study, not claims of professional certification.</sub>
 
-## GitHub activity
+## 📚 Currently learning
 
-::: {align="center"}
-`<a href="https://github.com/VividVortexes">`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=VividVortexes&show_icons=true&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af&icon_color=9ca3af&rank_icon=github" alt="VividVortexes GitHub statistics" />`{=html}
-`</a>`{=html} `<a href="https://github.com/VividVortexes">`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VividVortexes&layout=compact&hide_border=true&bg_color=0d1117&title_color=e5e7eb&text_color=9ca3af" alt="Most-used languages" />`{=html}
-`</a>`{=html}
+- [ ] Networking, operating system and Linux fundamentals
+- [ ] Web and application security in legal lab environments
+- [ ] Practical AI and automation projects
+- [ ] Secure coding and software engineering habits
+- [ ] Clear documentation for finished projects
 
-`<a href="https://github.com/VividVortexes">`{=html}
-`<img width="70%" src="https://streak-stats.demolab.com?user=VividVortexes&hide_border=true&background=0D1117&ring=9CA3AF&fire=9CA3AF&currStreakLabel=E5E7EB&sideLabels=9CA3AF&dates=6B7280&currStreakNum=E5E7EB&sideNums=E5E7EB" alt="GitHub contribution streak" />`{=html}
-`</a>`{=html}
-:::
+## 📊 GitHub activity
 
-## What I'm learning
+<div align="center">
 
--   [ ] Strengthen networking, operating-system, and Linux fundamentals.
--   [ ] Practise web and application security in legal lab environments.
--   [ ] Build practical AI and automation projects.
--   [ ] Improve secure coding and software engineering habits.
--   [ ] Publish clear documentation for completed projects.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=VividVortexes&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1&icon_color=22d3ee" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VividVortexes&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" alt="Most used languages" />
 
-## Connect
+<img width="70%" src="https://streak-stats.demolab.com?user=VividVortexes&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
 
-::: {align="center"}
-```{=html}
-<!-- Add only links that you own and want to share publicly. -->
-```
-`<a href="https://github.com/VividVortexes">`{=html}
-`<img src="https://img.shields.io/badge/GitHub-Follow-18181b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />`{=html}
-`</a>`{=html}
-`<!-- Example: replace YOUR_LINKEDIN with your LinkedIn username. -->`{=html}
-`<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">`{=html}
-`<img src="https://img.shields.io/badge/LinkedIn-Connect-18181b?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />`{=html}
-`</a>`{=html}
-`<!-- Example: replace YOUR_EMAIL with a public contact email. -->`{=html}
-`<a href="mailto:YOUR_EMAIL">`{=html}
-`<img src="https://img.shields.io/badge/Email-Contact-18181b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />`{=html}
-`</a>`{=html}
-:::
+</div>
 
-::: {align="center"}
-`<sub>`{=html}"Build with curiosity. Secure with
-purpose."`</sub>`{=html}
-:::
+## 🤝 Connect
+
+<div align="center">
+
+<a href="https://github.com/VividVortexes"><img src="https://img.shields.io/badge/GitHub-Follow-18181b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<!-- Add your details, then move these lines outside the comment.
+<a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-b91c1c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+-->
+
+<br/><br/>
+
+<sub><i>Build with curiosity. Secure with purpose.</i></sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e7490&height=100&section=footer" width="100%" alt="" />
+
+</div>
