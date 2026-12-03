@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Saumya, Defensive Security, Ethical Hacking and AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="1" stop-color="#062a2a"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0fdf4"/>
+      <stop offset="1" stop-color="#4ade80"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#14b8a6" stroke-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', Consolas, Menlo, monospace; }
+    .sweep { transform-origin: 975px 170px; animation: spin 5s linear infinite; }
+    .blip { animation: blink 2.5s ease-in-out infinite; }
+    .cursor { animation: blink 1s steps(2) infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes blink { 50% { opacity: 0.15; } }
+    @media (prefers-reduced-motion: reduce) { .sweep, .blip, .cursor { animation: none; } }
+  </style>
+
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+
+  <circle cx="70" cy="46" r="7" fill="#f87171"/>
+  <circle cx="94" cy="46" r="7" fill="#fbbf24"/>
+  <circle cx="118" cy="46" r="7" fill="#4ade80"/>
+
+  <text x="64" y="112" class="mono" font-size="20" fill="#2dd4bf">saumya@blue-team:~$ whoami</text>
+  <text x="60" y="198" class="mono" font-size="86" font-weight="700" fill="url(#ink)">SAUMYA</text>
+  <text x="64" y="244" class="mono" font-size="23" fill="#cbd5e1">Defensive Security  |  Ethical Hacking  |  AI</text>
+  <text x="64" y="294" class="mono" font-size="17" fill="#64748b">B.Tech CSE (Cyber Security)</text>
+  <rect class="cursor" x="366" y="280" width="10" height="18" fill="#4ade80"/>
+
+  <g fill="none" stroke="#2dd4bf" stroke-opacity="0.35">
+    <circle cx="975" cy="170" r="130"/>
+    <circle cx="975" cy="170" r="90"/>
+    <circle cx="975" cy="170" r="50"/>
+    <path d="M845 170H1105M975 40V300"/>
+  </g>
+  <g class="sweep">
+    <path d="M975 170L975 40A130 130 0 0 1 1067 78Z" fill="#22c55e" fill-opacity="0.22"/>
+    <path d="M975 170L1067 78" stroke="#4ade80" stroke-width="2"/>
+  </g>
+  <path d="M975 138l30 11v22c0 19-13 31-30 38-17-7-30-19-30-38v-22z" fill="#022c22" stroke="#4ade80" stroke-width="3"/>
+  <path d="M962 171l9 9 18-19" fill="none" stroke="#f0fdf4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="blip" cx="1040" cy="225" r="5" fill="#4ade80"/>
+  <circle class="blip" cx="910" cy="105" r="4" fill="#2dd4bf" style="animation-delay:1.2s"/>
+</svg>
