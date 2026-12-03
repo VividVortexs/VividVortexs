@@ -1,102 +1,153 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e7490&height=190&section=header&text=VividVortexes&fontSize=46&fontColor=f8fafc&fontAlignY=36&desc=Cybersecurity%20%E2%80%A2%20Artificial%20Intelligence%20%E2%80%A2%20Software&descSize=16&descAlignY=58" width="100%" alt="VividVortexes: Cybersecurity, Artificial Intelligence and Software" />
+<img src="./banner.svg" width="100%" alt="Saumya: Defensive Security, Ethical Hacking and AI" />
 
 <a href="https://github.com/VividVortexes">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Exploring+where+security+meets+AI;Building%2C+breaking%2C+learning%2C+improving;Curious+by+default" alt="Exploring where security meets AI. Building, breaking, learning, improving." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=22C55E&center=true&vCenter=true&width=700&lines=I+like+defending+things;I+break+things+(with+permission);Mostly+Python%2C+C+and+Rust;Building+security+tools+with+AI" alt="I like defending things and building security tools with AI" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Focus-Cybersecurity%20%2B%20AI-0e7490?style=flat-square" alt="Focus: Cybersecurity and AI" />
-<img src="https://img.shields.io/badge/Approach-Learn%20%E2%80%A2%20Build%20%E2%80%A2%20Share-334155?style=flat-square" alt="Learn, build, share" />
+<img src="https://img.shields.io/badge/B.Tech-CSE%20(Cyber%20Security)-0f766e?style=for-the-badge" alt="B.Tech CSE, Cyber Security" />
+<img src="https://img.shields.io/badge/Specialty-Defensive%20Security-2563eb?style=for-the-badge" alt="Defensive security" />
+<img src="https://img.shields.io/badge/Hacking-Ethical%20%26%20Authorized-16a34a?style=for-the-badge" alt="Ethical and authorized" />
 
 </div>
 
-## 👋 About me
+---
 
-I'm **VividVortexes**, a learner who likes to understand how systems work, find out how they fail, and build practical tools that make them better.
+## ☕ Hey, I'm Saumya
 
-- 🔐 **Security:** defensive concepts and secure system design
-- 🤖 **AI:** agents, LLM tooling and automation
-- 🛠️ **Building:** web apps, developer tools and embedded firmware
-- 🌱 **Method:** one project, one concept, one commit at a time
+I study computer science with a focus on cyber security, and defence is the side I enjoy most. I also do ethical hacking, because it's hard to protect something if you've never thought about how it breaks.
 
-> Stay curious, build responsibly, and document what you learn.
+Most of my time goes into Python, C and Rust. Python is for automation and testing tools, C is for getting close to memory and the operating system, and Rust is for systems and security tooling. I also build with AI and use it in my security work.
 
-## 🚀 Selected projects
+## 🧭 How I approach a problem
 
-| Project | What it does | Built with |
-|---|---|---|
-| **CodeNIM Agent** | Browser-based agentic IDE with a ReAct loop, five tools and real-time execution logs | NVIDIA NIM APIs |
-| **EW-SMART Scanner** | Team project for Smart India Hackathon 2026: simulated adaptive spectrum scan scheduling | Reinforcement learning (DQN, PPO) |
-| **Drone Firmware** | Flight stack with attitude estimation, telemetry, blackbox logging and swarm coordination | ESP32, STM32H743, RP2040, FreeRTOS, MAVLink v2 |
-| **Gram Sahayak** | Village information portal with government scheme data and an AI chatbot | Web, AI |
+```mermaid
+flowchart LR
+    A[Look around] --> B[Test it]
+    B --> C[Work out why it broke]
+    C --> D[Fix and harden]
+    D --> E[Automate the boring part]
+    E --> A
+```
 
-## 🧰 Tech stack
+## 🧰 My toolbox
 
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,rust,c,cpp,js,ts&theme=dark" alt="Python, Rust, C, C++, JavaScript, TypeScript" />
-
-**Web and data**
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,html,css,supabase&theme=dark" alt="React, Node.js, HTML, CSS, Supabase" />
-
-**Tools and platforms**
-
-<img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,vscode&theme=dark" alt="Linux, Bash, Git, GitHub, Docker, VS Code" />
-
-</div>
-
-## 🎯 Focus areas
-
-| Cybersecurity | Artificial Intelligence |
+| Language | What I use it for |
 |---|---|
-| Security fundamentals | Machine learning fundamentals |
-| Linux and networking | AI-assisted automation |
-| Web and application security | LLM applications and tooling |
-| Defensive security practices | Practical experimentation |
-| Secure development | Responsible AI |
-
-<sub>These are areas of interest and study, not claims of professional certification.</sub>
-
-## 📚 Currently learning
-
-- [ ] Networking, operating system and Linux fundamentals
-- [ ] Web and application security in legal lab environments
-- [ ] Practical AI and automation projects
-- [ ] Secure coding and software engineering habits
-- [ ] Clear documentation for finished projects
-
-## 📊 GitHub activity
+| **Rust** | Systems and security tooling |
+| **Python** | Security automation, AI/ML, penetration testing tools, exploit development, API testing |
+| **C** | Memory management, OS internals, low-level programming, vulnerability research |
+| **C++** | Systems programming |
+| **Go** | Tooling and services |
+| **TypeScript, JavaScript, HTML, CSS** | Web interfaces and applications |
+| **SQL** | Data and queries |
+| **Bash and PowerShell** | Linux and Windows automation |
+| **CUDA** | GPU computing |
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=VividVortexes&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1&icon_color=22d3ee" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VividVortexes&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" alt="Most used languages" />
-
-<img width="70%" src="https://streak-stats.demolab.com?user=VividVortexes&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
+<img src="https://skillicons.dev/icons?i=rust,python,c,cpp,go,ts,js,html,css&theme=dark" alt="Rust, Python, C, C++, Go, TypeScript, JavaScript, HTML, CSS" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=linux,bash,powershell,git,github,docker,vscode&theme=dark" alt="Linux, Bash, PowerShell, Git, GitHub, Docker, VS Code" />
+<br/><br/>
+<img src="https://img.shields.io/badge/SQL-334155?style=for-the-badge" alt="SQL" />
+<img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="CUDA" />
+<img src="https://img.shields.io/badge/Networking-0e7490?style=for-the-badge" alt="Networking" />
+<img src="https://img.shields.io/badge/Operating%20Systems-475569?style=for-the-badge" alt="Operating systems" />
 
 </div>
 
-## 🤝 Connect
+## 🔭 What pulls me in
+
+<details open>
+<summary><b>🏰 Defence</b></summary>
+<br/>
+
+Designing systems that are harder to break, and using AI to help protect them.
+
+</details>
+
+<details>
+<summary><b>🔓 Ethical hacking</b></summary>
+<br/>
+
+Penetration testing tools, API testing, exploit development and vulnerability research.
+
+</details>
+
+<details>
+<summary><b>🧠 AI and security</b></summary>
+<br/>
+
+AI/ML, and building tools that make defensive and authorised offensive work quicker.
+
+</details>
+
+<details>
+<summary><b>🔬 Under the hood</b></summary>
+<br/>
+
+Networking, operating system internals, memory management and low-level code.
+
+</details>
+
+## 🤞 My ground rules
+
+- I only test what I own, or what I have written permission to test.
+- If I find a vulnerability, I report it responsibly.
+- A finding isn't much use without a way to fix it.
+
+<!-- PROJECTS: fill in Saumya's real projects, then move this block outside the comment.
+## 📌 Things I've built
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Name](https://github.com/VividVortexes/REPO) | One-line description | Languages |
+-->
+
+## 📈 On GitHub
+
+<div align="center">
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=VividVortexes&bg_color=020617&color=cbd5e1&line=22c55e&point=f0fdf4&area=true&area_color=14b8a6&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity graph" />
+
+<table>
+<tr>
+<th width="50%">Activity so far</th>
+<th width="50%">Languages I push</th>
+</tr>
+<tr>
+<td><img width="100%" src="https://github-readme-stats.vercel.app/api?username=VividVortexes&show_icons=true&rank_icon=percentile&custom_title=GitHub%20stats&hide_border=true&bg_color=020617&title_color=4ade80&text_color=cbd5e1&icon_color=2dd4bf" alt="GitHub statistics" /></td>
+<td><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VividVortexes&layout=donut-vertical&langs_count=6&hide_border=true&bg_color=020617&title_color=4ade80&text_color=cbd5e1&icon_color=2dd4bf" alt="Most used languages" /></td>
+</tr>
+<tr>
+<th colspan="2">Current streak</th>
+</tr>
+<tr>
+<td colspan="2" align="center"><img width="75%" src="https://streak-stats.demolab.com?user=VividVortexes&hide_border=true&background=020617&ring=22C55E&fire=FBBF24&currStreakLabel=4ADE80&sideLabels=CBD5E1&dates=64748B&currStreakNum=F0FDF4&sideNums=2DD4BF" alt="Contribution streak" /></td>
+</tr>
+</table>
+
+</div>
+
+## 👋 Say hello
 
 <div align="center">
 
 <a href="https://github.com/VividVortexes"><img src="https://img.shields.io/badge/GitHub-Follow-18181b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
-<!-- Add your details, then move these lines outside the comment.
+<!-- Add Saumya's details, then move these lines outside the comment.
 <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-Contact-b91c1c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 -->
 
 <br/><br/>
 
-<sub><i>Build with curiosity. Secure with purpose.</i></sub>
+<i>Thanks for stopping by. If you spot something I could do better, tell me.</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:0e7490&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f766e,100:22c55e&height=110&section=footer" width="100%" alt="" />
 
 </div>
