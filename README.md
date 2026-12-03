@@ -24,14 +24,9 @@ Most of my time goes into Python, C and Rust. Python is for automation and testi
 
 ## 🧭 How I approach a problem
 
-```mermaid
-flowchart LR
-    A[Look around] --> B[Test it]
-    B --> C[Work out why it broke]
-    C --> D[Fix and harden]
-    D --> E[Automate the boring part]
-    E --> A
-```
+<img src="./approach.svg" width="100%" alt="My loop: look around, test it, find the why, harden it, automate, then repeat" />
+
+<p align="center"><i>I'd rather understand why something broke than just patch over it.</i></p>
 
 ## 🧰 My toolbox
 
@@ -62,37 +57,32 @@ flowchart LR
 
 ## 🔭 What pulls me in
 
-<details open>
-<summary><b>🏰 Defence</b></summary>
-<br/>
-
-Designing systems that are harder to break, and using AI to help protect them.
-
-</details>
-
-<details>
-<summary><b>🔓 Ethical hacking</b></summary>
-<br/>
-
-Penetration testing tools, API testing, exploit development and vulnerability research.
-
-</details>
-
-<details>
-<summary><b>🧠 AI and security</b></summary>
-<br/>
-
-AI/ML, and building tools that make defensive and authorised offensive work quicker.
-
-</details>
-
-<details>
-<summary><b>🔬 Under the hood</b></summary>
-<br/>
-
-Networking, operating system internals, memory management and low-level code.
-
-</details>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🏰 Keeping things standing</h3>
+<p>Defence is home for me. I like working out where a system is weak and making it harder to break.</p>
+<p><code>secure design</code> <code>hardening</code> <code>AI-assisted defence</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>🔓 Knocking, with permission</h3>
+<p>Testing shows me what a design review can miss. I stick to systems I'm allowed to touch.</p>
+<p><code>pentest tools</code> <code>API testing</code> <code>exploit dev</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🧠 Teaming up with AI</h3>
+<p>I build tools with AI and use it to take the repetitive parts out of security work.</p>
+<p><code>AI/ML</code> <code>automation</code> <code>tool building</code></p>
+</td>
+<td width="50%" valign="top">
+<h3>🔬 Going under the hood</h3>
+<p>I want to know what happens below the abstraction: memory, the operating system and the network.</p>
+<p><code>OS internals</code> <code>memory</code> <code>networking</code> <code>vuln research</code></p>
+</td>
+</tr>
+</table>
 
 ## 🤞 My ground rules
 
