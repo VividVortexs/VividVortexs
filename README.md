@@ -36,13 +36,6 @@
 I study computer science with a focus on cyber security, and defence is the side I enjoy most. I also do ethical hacking, because it's hard to protect something if you've never thought about how it breaks.
 
 Most of my time goes into **Python, C and Rust**:
-
-| | Language | Why |
-|:-:|---|---|
-| 🐍 | **Python** | Automation and testing tools |
-| ⚙️ | **C** | Getting close to memory and the operating system |
-| 🦀 | **Rust** | Systems and security tooling |
-
 I also build with AI and use it in my security work.
 
 <br/>
